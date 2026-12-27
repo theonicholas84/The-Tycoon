@@ -1,0 +1,1 @@
+export class Clock{constructor(fn){this.speed=0;this.elapsed=0;this.timer=setInterval(()=>{if(!this.speed)return;this.elapsed+=250*this.speed;while(this.elapsed>=5000){this.elapsed-=5000;fn()}},250)}set(n){this.speed=n}destroy(){clearInterval(this.timer)}}
